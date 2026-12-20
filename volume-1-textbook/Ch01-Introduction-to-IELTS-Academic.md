@@ -327,7 +327,7 @@ The conversion from raw marks to band is not fixed; it is adjusted for each test
 
 **Read that table again and let it change how you think.**
 
-To get Band 7 in Reading you need about **30 out of 40**. You can get **ten questions wrong** and still hit your target. This is the single most liberating fact in IELTS preparation, and it has a direct strategic consequence: *a hard question is worth exactly the same as an easy one.* Never spend four minutes on a question that was designed to cost you four minutes. (This is the author's "Choose your battles", p. 21 — Lesson 3.17.)
+To get Band 7 in Reading you need about **30 out of 40**. You can get **ten questions wrong** and still hit your target. This is the single most liberating fact in IELTS preparation, and it has a direct strategic consequence: *a hard question is worth exactly the same as an easy one.* Never spend four minutes on a question that was designed to cost you four minutes. (This is the author's "Choose your battles", p. 21 — Lesson 3.15.)
 
 ### Writing and Speaking: there is no raw score
 
@@ -681,7 +681,7 @@ After two weeks you will see the same three or four entries repeating. Those are
 > **ORIGINAL PRACTICE MATERIAL.** Written for this course. Not official IELTS content.
 
 ### Purpose
-This is a short-form test, not a mock examination. It takes about **70 minutes** and samples every skill. Its job is to tell you where your marks are cheapest, so that the 21-day programme in Chapter 9 can be pointed at the right targets.
+This is a short-form test, not a mock examination. It takes about **75 minutes** and samples every skill. Its job is to tell you where your marks are cheapest, so that the 21-day programme in Chapter 9 can be pointed at the right targets.
 
 ### Instructions
 - Sit all four sections in one go, with no breaks and no dictionary.
@@ -784,7 +784,7 @@ Which **TWO** changes do the speakers decide to make to their survey?
 
 **F**  &nbsp; The legal position has shifted considerably since the first animals entered that Scottish loch. Beavers in Scotland were granted protected status in 2019, which made it an offence to kill them or damage their lodges without a licence; protection followed in England in 2022. The debate has consequently changed its shape. For twenty years the question was whether beavers should be here at all. It is now, in practice, a question of management: where populations should be allowed to expand, how quickly, who pays when a dam floods a field, and who decides. That is a less romantic argument than the one about restoring a lost species. It is also the argument that will determine whether the return of the beaver is remembered as a success.
 
-*(approx. 740 words)*
+*(approx. 775 words)*
 
 ---
 

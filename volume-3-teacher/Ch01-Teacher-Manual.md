@@ -72,12 +72,12 @@ Chapter 1 is not warm-up material. It does three jobs, and if any one of them is
 | Time | Stage | What you do |
 |---|---|---|
 | 0–5 | Set up | Exam conditions. Phones away. Clock visible. Explain that the result is not a band score and will not be collected |
-| 5–17 | Listening | Read the script (Part E) aloud **once**, at natural conversational speed, or play your recording. Do **not** slow down, repeat, or emphasise answers. 2 minutes at the end to check |
-| 17–37 | Reading | 20 minutes, strictly |
-| 37–57 | Writing Task 1 | 20 minutes, strictly |
-| 57–72 | Writing Task 2 | 15 minutes: plan + introduction + one body paragraph |
-| 72–82 | Speaking | Pair students. One examiner, one candidate, then swap. Recording essential. In a large class, run Speaking as homework with phone recordings |
-| 82–90 | Hand out the key | Students mark Listening and Reading themselves, then **classify every error** using Step 2 of Lesson 1.13. Route selection is homework |
+| 5–15 | Listening | Read the script (Part E) aloud **once**, at natural conversational speed, or play your recording. Do **not** slow down, repeat, or emphasise answers. 2 minutes at the end to check |
+| 15–35 | Reading | 20 minutes, strictly |
+| 35–55 | Writing Task 1 | 20 minutes, strictly |
+| 55–70 | Writing Task 2 | 15 minutes: plan + introduction + one body paragraph |
+| 70–80 | Speaking | Pair students. One examiner, one candidate, then swap. Recording essential. In a large class, run Speaking as homework with phone recordings |
+| 80–90 | Hand out the key | Students mark Listening and Reading themselves, then **classify every error** using Step 2 of Lesson 1.13. Route selection is homework |
 
 **Homework:** Complete Lesson 1.13 Steps 2–6 and the Lesson 1.14 checklist. Bring the completed MY DIAGNOSTIC SUMMARY to the next lesson. Do any pre-work the route requires *before* Chapter 2.
 
@@ -90,7 +90,7 @@ Chapter 1 is not warm-up material. It does three jobs, and if any one of them is
 | 1 | 1.1–1.4 | Drop the test-day section to a handout if time is short; keep 1.2 as a retrieval task |
 | 2 | 1.5–1.6 | Protect the full hour for the two scoring lessons. This is the highest-value hour in the chapter |
 | 3 | 1.7–1.11 | Tight. Set 1.7's reflection and 1.10's correction task as homework; keep 1.8's four extracts and 1.9's failure modes in class |
-| 4 | 1.12–1.14 | The diagnostic will not fit in 60 minutes. Set Listening + Reading in class (37 min) and the Writing and Speaking sections as timed homework. Use the remaining 20 minutes for error classification once the Listening and Reading sections are marked |
+| 4 | 1.12–1.14 | The diagnostic will not fit in 60 minutes. Set Listening + Reading in class (35 min) and the Writing and Speaking sections as timed homework. Use the remaining 20 minutes for error classification once the Listening and Reading sections are marked |
 
 **If you have only one 60-minute lesson before the programme starts:** teach 1.5, 1.6 and 1.9, set the diagnostic as timed homework, and teach 1.13 at the start of your Chapter 2 lesson. Do not skip the diagnostic. A programme pointed at the wrong target wastes 21 days.
 
@@ -226,9 +226,9 @@ These four extracts exist so that students stop thinking of bands as a vague qua
 
 ---
 
-### SECTION 1 SCRIPT — Questions 1–5
+### PART 1 SCRIPT — Questions 1–5
 
-*[Read aloud:]* **Section 1. You will hear a telephone conversation between a student and a member of staff at a student housing service. First you have some time to look at questions one to five.**
+*[Read aloud:]* **Part 1. You will hear a telephone conversation between a student and a member of staff at a student housing service. First you have some time to look at questions one to five.**
 
 *[Pause 20 seconds.]*
 
@@ -280,7 +280,7 @@ These four extracts exist so that students stop thinking of bands as a vague qua
 
 ---
 
-### SECTION 2 SCRIPT — Questions 6–10
+### PART 2 SCRIPT — Questions 6–10
 
 *[Read aloud:]* **Now listen and answer questions six to ten.**
 
@@ -697,6 +697,23 @@ Do not begin Chapter 2 until every student has:
 3. Two source supersessions shown to students in "Then and now" boxes, not applied silently.
 4. Output: Markdown masters now; navy/white/grey/gold print design applied at Stage 5.
 5. Teaching context: both classroom and self-study, with **[SS]** notes where they differ.
+
+**Lesson numbering fixed by Chapter 1's forward references** (binding on later chapters):
+
+| Range | Content |
+|---|---|
+| 2.1–2.8 | Listening fundamentals (2.2 rubrics and word limits) |
+| 2.9 | The Listening trap taxonomy |
+| 2.10–2.22 | The thirteen Listening question types, one lesson each (2.16 answer transfer, both modes) |
+| 3.1–3.16 | Reading fundamentals — 3.3 the 15-20-25 rule, 3.11 elimination and absolute options, 3.15 choosing your battles, 3.16 reading from the text not from knowledge |
+| 3.17 | **Special focus: True / False / Not Given** (extended, 30+ graded items) |
+| 3.18 | **Special focus: Matching Headings** (extended) |
+| 3.19–3.33 | The fifteen Reading question types, one lesson each |
+| 4.4 | The Task 1 overview |
+| 5.2–5.11 | Task 2 question decomposition, position, paragraph development, cohesion |
+| 6.5, 6.7, 6.12 | Pronunciation self-diagnosis; Part 1 answer shape; the Part 2 two-minute drill |
+
+*(Chapter 3's 18 fundamentals from the Stage 1 outline are delivered in 16 lessons: skimming with scanning, and paraphrase with synonyms, are each taught as one lesson.)*
 
 **Next:** Chapter 2 — Listening. Fundamentals (2.1–2.8), the trap taxonomy (2.9), then all thirteen question types as separate lessons (2.10–2.22), plus the transfer routines for both delivery modes (2.16).
 
