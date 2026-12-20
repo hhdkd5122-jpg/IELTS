@@ -124,9 +124,12 @@ Listening, Reading and Writing are taken **on the same day, one after another, w
 
 The Speaking test may be on the same day, or up to **seven days before or after**.
 
-> **THEN AND NOW**
+> ### THEN AND NOW
+>
 > **The original book says:** "In some cases the Speaking section is held a day later." (p. 6)
+>
 > **The current requirement is:** Speaking may be scheduled up to **7 days before or after** the other three parts.
+>
 > **What to do:** When you book, check your Speaking slot immediately. Do not assume it is the same afternoon.
 
 ### Part by part
@@ -142,18 +145,24 @@ The Speaking test may be on the same day, or up to **seven days before or after*
 
 The questions get harder as you go. Part 1 gives you names, numbers and dates. Part 4 gives you an unbroken academic lecture with no conversational repetition to help you.
 
-> **THEN AND NOW**
+> ### THEN AND NOW
+>
 > **The original book says:** Listening has "about 38–40 questions" (p. 6), and the test opens with a worked example (p. 10).
+>
 > **The current requirement is:** There are always exactly **40** questions. The automatic worked example at the start of Part 1 has been **removed** — the recording goes straight into the task.
+>
 > **What to do:** Use every second of your preview time. There is no longer a free example to settle you in.
 
 **READING — 3 passages, 40 questions, 60 minutes.**
 
 Three long passages, totalling roughly 2,150–2,750 words, taken from books, journals, magazines and newspapers and written for a non-specialist readership. At least one will present a developed argument. Passages get harder: Passage 1 is the most accessible, Passage 3 the densest.
 
-> **THEN AND NOW**
+> ### THEN AND NOW
+>
 > **The original book says:** "Passages progress in difficulty, with the first being the easiest and **the fourth** is the hardest." (p. 7)
+>
 > **The current requirement is:** There are **three** passages in Academic Reading, not four.
+>
 > **What to do:** Plan your hour across three passages. (The method for doing that is the 15-20-25 rule, Lesson 3.3.)
 
 **There is no extra time to transfer your Reading answers.** The 60 minutes includes everything.
@@ -184,9 +193,12 @@ Both tasks are marked on four criteria:
 | 2 Long turn | 3–4 min | You get a card, **1 minute** to prepare and make notes, then speak for **1–2 minutes**. One or two rounding-off questions follow |
 | 3 Discussion | 4–5 min | Abstract discussion of issues connected to the Part 2 topic |
 
-> **THEN AND NOW**
+> ### THEN AND NOW
+>
 > **The original book says:** Speaking "takes up to 15 minutes" (p. 6), and "the tape is to test the examiner and not you" (p. 8).
+>
 > **The current requirement is:** Speaking is **11–14 minutes**. The recording is standard practice, used for quality assurance and for any appeal against your score.
+>
 > **What to do:** Time your practice to 11–14 minutes, not 15. And know that the recording can work in your favour if you ever want your result re-marked.
 
 ### Memorise this
@@ -202,9 +214,12 @@ By the end of this lesson you can state the differences between the two delivery
 
 ---
 
-> **THEN AND NOW**
+> ### THEN AND NOW
+>
 > **The original book says:** nothing — computer-delivered IELTS did not exist when it was written. Its advice assumes a paper booklet, a pencil, and a separate answer sheet throughout.
+>
 > **The current position:** Both modes exist. The questions, the scoring and the Speaking test are identical. The mechanics are not.
+>
 > **What to do:** Read this lesson, decide which mode you will sit, and then practise in that mode. Several techniques in this course change depending on your answer.
 
 | | **Paper-based** | **Computer-delivered** |
@@ -388,9 +403,12 @@ Three consequences follow, and they are not obvious.
 
 **3. Many institutions set a minimum in each skill, not just an overall.** A university may require "7.0 overall with no band below 6.5". Under that rule, an overall of 7.0 built on a Writing 6.0 is a rejection. **Find out your requirement now**, before you plan your revision, and write it in the box below.
 
-> **MY TARGET**
+> ### MY TARGET
+>
 > Overall: _______
+>
 > Minimum per skill: L ____ R ____ W ____ S ____
+>
 > Deadline: ______________
 
 ### Practice
@@ -608,9 +626,12 @@ And there is a second reason, which is about order. Most candidates should **do 
 
 Find out now, once, how many words *you* write per line in your normal handwriting on lined paper. Then you never count again: you count **lines**.
 
-> **MY HANDWRITING**
+> ### MY HANDWRITING
+>
 > Average words per line: ______
+>
 > Lines needed for 160 words (Task 1): ______
+>
 > Lines needed for 270 words (Task 2): ______
 
 ### Practice
@@ -995,14 +1016,22 @@ Listen to your recording once, with the Band 6 / 7 / 8 Speaking table open. Then
 
 ### Step 6 — Write your plan down
 
-> **MY DIAGNOSTIC SUMMARY**
+> ### MY DIAGNOSTIC SUMMARY
+>
 > Date: ____________
+>
 > Listening ____ / 10 · Reading ____ / 13
+>
 > My three commonest failure modes: 1 ______________ 2 ______________ 3 ______________
+>
 > My weakest skill: ______________
+>
 > My route: ______________
+>
 > Pre-work I must do before Day 1: ______________
+>
 > My target band, overall and per skill: ______________
+>
 > My test date: ______________
 
 ---

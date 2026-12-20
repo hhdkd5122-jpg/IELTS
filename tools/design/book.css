@@ -1,0 +1,73 @@
+:root{
+  --navy:#16263F; --navy-soft:#2B3E5C; --gold:#B08D3F; --gold-pale:#F0E6D2;
+  --grey:#F4F5F7; --grey-line:#D9DDE3; --ink:#1C1F24; --ink-soft:#4A5058;
+}
+@page{ size:A4; margin:22mm 18mm 20mm 18mm; }
+*{ box-sizing:border-box; }
+body{
+  font-family:"Georgia","Times New Roman",serif;
+  font-size:10.3pt; line-height:1.52; color:var(--ink);
+  margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+h1,h2,h3,h4,h5{ font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; color:var(--navy); line-height:1.22; }
+
+/* cover lives in its own document */
+/*
+.cover{ page-break-after:always; height:247mm; position:relative; background:var(--navy); color:#fff;
+        margin:-22mm -18mm 0 -18mm; padding:34mm 22mm; }
+.cover:before{ content:""; position:absolute; left:0; right:0; top:84mm; height:2.5pt; background:var(--gold); }
+.cover .eyebrow{ font-family:Helvetica,Arial,sans-serif; letter-spacing:.34em; font-size:8.5pt;
+                 text-transform:uppercase; color:var(--gold); margin-bottom:16mm; }
+.cover h1{ font-family:Helvetica,Arial,sans-serif; color:#fff; font-size:31pt; font-weight:300;
+           letter-spacing:-.01em; margin:0 0 4mm 0; }
+.cover h1 b{ font-weight:700; display:block; }
+.cover .sub{ font-size:12.5pt; color:#C9D2E0; margin-top:26mm; font-style:italic; }
+.cover .vol{ position:absolute; bottom:34mm; left:22mm; right:22mm; }
+.cover .vol .n{ font-family:Helvetica,Arial,sans-serif; font-size:9pt; letter-spacing:.28em;
+                text-transform:uppercase; color:var(--gold); }
+.cover .vol .t{ font-family:Helvetica,Arial,sans-serif; font-size:17pt; color:#fff; margin-top:3mm; }
+.cover .rule{ height:.6pt; background:#53627C; margin:7mm 0; }
+.cover .meta{}
+*/
+
+/* ---------- HEADINGS ---------- */
+h1{ font-size:19pt; font-weight:700; margin:0 0 6mm 0; padding-bottom:3mm;
+    border-bottom:2.5pt solid var(--gold); page-break-before:always; page-break-after:avoid; }
+h1:first-of-type{ page-break-before:auto; }
+h2{ font-size:13.5pt; font-weight:700; margin:9mm 0 3mm 0; page-break-after:avoid; }
+h3{ font-size:11pt; font-weight:700; margin:6mm 0 2mm 0; color:var(--navy-soft); page-break-after:avoid; }
+h4{ font-size:9.6pt; font-weight:700; margin:5mm 0 1.5mm 0; color:var(--navy-soft);
+    text-transform:uppercase; letter-spacing:.05em; page-break-after:avoid; }
+p{ margin:0 0 2.6mm 0; }
+strong{ color:var(--navy); }
+em{ color:var(--ink-soft); }
+
+/* ---------- TABLES ---------- */
+table{ border-collapse:collapse; width:100%; margin:3.5mm 0 5mm 0; font-size:8.9pt;
+       font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; page-break-inside:avoid; }
+thead th{ background:var(--navy); color:#fff; font-weight:600; text-align:left;
+          padding:2mm 2.4mm; border:none; font-size:8.6pt; }
+tbody td{ padding:1.9mm 2.4mm; border-bottom:.5pt solid var(--grey-line); vertical-align:top; line-height:1.4; }
+tbody tr:nth-child(even) td{ background:var(--grey); }
+tbody td strong{ color:var(--navy); }
+
+/* ---------- BOXES ---------- */
+blockquote{ margin:4mm 0; padding:3mm 4mm 3mm 5mm; background:var(--grey);
+            border-left:2.5pt solid var(--gold); page-break-inside:avoid; font-size:9.6pt; }
+blockquote p{ margin:0 0 2mm 0; }
+blockquote p:last-child{ margin-bottom:0; }
+blockquote h3{ margin:0 0 2mm 0; font-family:Helvetica,Arial,sans-serif; font-size:8.6pt;
+               letter-spacing:.16em; text-transform:uppercase; color:var(--gold); font-weight:700; }
+blockquote table{ margin:2mm 0 1mm 0; background:#fff; }
+blockquote blockquote{ background:#fff; border-left:1.5pt solid var(--grey-line); }
+
+ul,ol{ margin:0 0 3mm 0; padding-left:5.5mm; }
+li{ margin-bottom:1.1mm; }
+hr{ border:none; border-top:.5pt solid var(--grey-line); margin:7mm 0; }
+
+/* answer-key / notes small print */
+code{ font-family:"Courier New",monospace; font-size:9pt; }
+a{ color:var(--navy); text-decoration:none; }
+
+/* writing lines for student boxes */
+

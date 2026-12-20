@@ -1,0 +1,16 @@
+@page{ size:A4; margin:0; }
+html,body{ margin:0; padding:0; }
+*{ box-sizing:border-box; }
+body{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.cover{ width:210mm; height:297mm; background:#16263F; color:#fff; position:relative;
+        padding:40mm 24mm; font-family:"Helvetica Neue",Helvetica,Arial,sans-serif; }
+.eyebrow{ letter-spacing:.34em; font-size:8.5pt; text-transform:uppercase; color:#B08D3F; }
+h1{ font-size:30pt; font-weight:300; margin:18mm 0 0 0; line-height:1.22; color:#fff; }
+h1 b{ font-weight:700; display:block; }
+.goldrule{ height:2.5pt; background:#B08D3F; width:62mm; margin:10mm 0 0 0; }
+.sub{ font-family:Georgia,serif; font-style:italic; font-size:13pt; color:#C9D2E0; margin-top:9mm; }
+.vol{ position:absolute; left:24mm; right:24mm; bottom:34mm; }
+.rule{ height:.6pt; background:#53627C; margin:7mm 0; }
+.n{ font-size:9pt; letter-spacing:.28em; text-transform:uppercase; color:#B08D3F; }
+.t{ font-size:17pt; margin-top:3mm; }
+.meta{ font-family:Georgia,serif; font-size:8.6pt; color:#A8B4C6; line-height:1.7; }
